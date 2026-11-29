@@ -1,50 +1,86 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
     {
-      "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
-      "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
-      "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
-      "source": "Inc42",
-      "date": "2026-11-28",
+      "title": "Kolkata records 50% rise in data centre pipeline",
+      "summary": "The number of proposed data centre facilities in Kolkata increased to three in Q3 2026 from two in 2025.",
+      "url": "https://yourstory.com/2026/11/kolkata-records-50-rise-in-data-centre-pipeline-",
+      "source": "YourStory",
+      "date": "2026-11-29",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Fintech Startups To Watch: Startups That Caught Our Eye In November",
-      "summary": "It was a stormy November for the Indian fintech sector. Even as the Diwali season brought a surge in digital…",
-      "url": "https://inc42.com/startups/fintech-startups-to-watch-startups-that-caught-our-eye-in-november/",
-      "source": "Inc42",
-      "date": "2026-11-28",
+      "title": "IKEA aims to double production in India in next 5 years; increase furniture manufacturing",
+      "summary": "IKEA, which works with around 70 production partners in India, currently sources products worth about 400 million euros annually from the country.",
+      "url": "https://yourstory.com/2026/11/ikea-double-production-india-next-5-years-increase-furniture-manufacturing",
+      "source": "YourStory",
+      "date": "2026-11-29",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "How Adi Vaani's AI Tribal Language Platform is Preserving Bharat's Indigenous Voices",
-      "summary": "Started last year, the Adi Vaani project's AI-powered translation platform serves tribal languages that are often overlooked.",
-      "url": "https://analyticsindiamag.com/ai-features/adivaani-builds-ai-for-tribal-languages-from-community-written-data",
-      "source": "Analytics India Magazine",
-      "date": "2026-11-28",
+      "title": "AI app builder Rocket.new to shut down on December 31",
+      "summary": "The Surat-based startup, backed by Salesforce Ventures, Accel, and others, has raised $25.2 million across six rounds. Rocket.new users can keep building apps through December 5 and export their projects before the…",
+      "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31",
+      "source": "YourStory",
+      "date": "2026-11-29",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Personal AI Agents Are Coming: Who Owns The Customer Now?",
-      "summary": "Next time you want to order groceries, book a restaurant, or check your bank balance, you may not have to…",
-      "url": "https://inc42.com/features/personal-ai-agents-are-coming-who-owns-the-customer-now/",
-      "source": "Inc42",
-      "date": "2026-11-28",
+      "title": "What’s next for Flipkart’s Kalyan Krishnamurthy? Swiggy Instamart, Masters’ Union cut jobs",
+      "summary": "From building a startup and backing founders to running another company, joining a board or advising the government, Kalyan Krishnamurthy has several paths open after nearly a decade at Flipkart’s helm.",
+      "url": "https://yourstory.com/2026/11/whats-next-for-flipkart-kalyan-krishnamurthy-instamart-masters-union-cut-jobs",
+      "source": "YourStory",
+      "date": "2026-11-29",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "FY26 Financial Tracker: Tracking The Financial Performance Of Indian Startups",
-      "summary": "The Indian startup ecosystem continued to mature in FY26, with 22 new-age tech companies making their public market debut as…",
-      "url": "https://inc42.com/features/fy26-financial-tracker-tracking-the-financial-performance-of-indian-startups/",
-      "source": "Inc42",
-      "date": "2026-11-28",
+      "title": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+      "summary": "Automation, robots, AI: test your business creativity with Edition 260 of our weekly quiz!",
+      "url": "https://yourstory.com/2026/11/automation-robots-ai-business-creativity-entrepreneur-quiz",
+      "source": "YourStory",
+      "date": "2026-11-29",
       "category": "General",
       "region": "India"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "source": "TechCrunch AI",
+      "date": "2026-11-28",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and…",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "source": "The Verge AI",
+      "date": "2026-11-28",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "source": "TechCrunch AI",
+      "date": "2026-11-28",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "source": "TechCrunch AI",
+      "date": "2026-11-28",
+      "category": "General",
+      "region": "Global"
     },
     {
       "title": "Android’s DIY widgets are a bit of vibe-coding fun",
@@ -70,42 +106,6 @@
       "url": "https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/",
       "source": "MIT Technology Review",
       "date": "2026-11-27",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury as a teenager, which left him paralyzed and without a left hand.…",
-      "url": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
-      "source": "MIT Technology Review",
-      "date": "2026-11-27",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "source": "TechCrunch AI",
-      "date": "2026-11-26",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch AI",
-      "date": "2026-11-26",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost…",
-      "url": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "source": "MIT Technology Review",
-      "date": "2026-11-26",
       "category": "General",
       "region": "Global"
     }

@@ -1,113 +1,113 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "items": [
     {
-      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
-      "summary": "SpaceX and Nvidia revealed the chip configuration for Elon Musk's future Starmind constellation.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatbot's privacy policy.",
-      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "source": "The Verge AI",
-      "date": "2026-12-01",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01",
-      "category": "Tech",
-      "region": "Global"
-    },
-    {
-      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "summary": "Google plans to turn Search into a \"personal knowledge agent\" that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027…",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "source": "The Verge AI",
-      "date": "2026-12-01",
-      "category": "Tech",
-      "region": "Global"
-    },
-    {
-      "title": "Pakistan Directs Netflix To Block Indian Content In Tit-For-Tat",
-      "summary": "The Pakistan Telecommunication Authority (PTA) has asked Netflix to suspend Indian-origin content in Pakistan. This comes days after Indian officials…",
-      "url": "https://inc42.com/buzz/pakistan-directs-netflix-to-block-indian-content-in-tit-for-tat/",
+      "title": "Eternal And Jio’s Enterprise AI Bets, VC Exits In 2026 & More",
+      "summary": "Chasing The Enterprise AI Goldmine India’s biggest tech players are suddenly chasing enterprise AI budgets. While Eternal has rolled out…",
+      "url": "https://inc42.com/buzz/eternal-and-jios-enterprise-ai-bets-vc-exits-in-2026-more/",
       "source": "Inc42",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch AI",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "Meta’s Muse Charm is officially on sale",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-01",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Freyr Energy secures $10M from Mirova",
-      "summary": "The capital will be used to finance Freyr Energy’s inventory, including solar panels, inverters and other equipment required for rooftop installations.",
-      "url": "https://yourstory.com/2026/12/freyr-energy-secures-usd-10m-from-mirova",
+      "title": "From connected mobility to battery intelligence: Ursaa's attempt to predict the health of EV batteries",
+      "summary": "Noida-based Ursaa, a bootstrapped EV analytics company founded in 2022, is moving from fleet tracking into battery intelligence to help operators predict battery health.",
+      "url": "https://yourstory.com/2026/12/from-connected-mobility-battery-intelligence-ursaas-attempt-predict-health-ev-batteries",
       "source": "YourStory",
-      "date": "2026-12-01",
-      "category": "Tech",
-      "region": "India"
-    },
-    {
-      "title": "Allahabad HC Seeks Google, Meta Response Over PIL On Obscene Songs",
-      "summary": "The Allahabad High Court (HC) has sought responses from Google, Meta and four music streaming platforms over a public interest…",
-      "url": "https://inc42.com/buzz/allahabad-hc-seeks-google-meta-response-over-pil-on-obscene-songs/",
-      "source": "Inc42",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Fabhotels Parent Travelstack Turns Profitable In FY26; Reports ₹43 Cr Profit",
-      "summary": "IPO-bound traveltech company Travelstack posted a net profit of ₹43.2 Cr in the financial year ending March 2026 (FY26), against…",
-      "url": "https://inc42.com/buzz/fabhotels-parent-travelstack-turns-profitable-in-fy26-reports-%e2%82%b943-cr-profit/",
-      "source": "Inc42",
-      "date": "2026-12-01",
+      "title": "Keralam CM asks entrepreneurs what’s holding them back. Founders have answers",
+      "summary": "Responding to Chief Minister VD Satheesan’s LinkedIn post, founders called for faster grant disbursements, better access to capital and greater public procurement.",
+      "url": "https://yourstory.com/2026/12/keralam-cm-entrepreneurs-whats-holding-them-back-founders-answers",
+      "source": "YourStory",
+      "date": "2026-12-03",
       "category": "Tech",
       "region": "India"
     },
     {
-      "title": "Amazon To Shut Kindle E-Book Store In India",
-      "summary": "Amazon is winding down its locally tailored Kindle ebook business in India. In a blog post today, the ecommerce giant…",
-      "url": "https://inc42.com/buzz/amazon-to-shut-kindle-e-book-store-in-india/",
+      "title": "FarMart Nets $35 Mn To Scale AI Stack",
+      "summary": "Agritech startup FarMart has raised $35 Mn (₹325.3 Cr) in a Series C funding round led by Impact Fund Denmark…",
+      "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
       "source": "Inc42",
-      "date": "2026-12-01",
+      "date": "2026-12-03",
       "category": "General",
       "region": "India"
+    },
+    {
+      "title": "FarMart raises $35M in Series C led by overseas impact funds",
+      "summary": "FarMart said it will use this funding round to strengthen its artificial intelligence and fulfillment capabilities, expand logistics networks and invest in quality assurances.",
+      "url": "https://yourstory.com/2026/12/farmart-raises-35m-in-series-c-led-by-overseas-impact-funds",
+      "source": "YourStory",
+      "date": "2026-12-03",
+      "category": "Tech",
+      "region": "India"
+    },
+    {
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive…",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge AI",
+      "date": "2026-12-02",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "How renewables can work together for cheaper power",
+      "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun…",
+      "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-02",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-02",
+      "category": "General",
+      "region": "Global"
     }
   ]
 }

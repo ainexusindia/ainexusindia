@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
-      "title": "Cryptography for normies",
-      "summary": "Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government…",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "source": "The Verge AI",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "IPO-Bound Atomberg Nets ₹596 Cr From Anchor Investors",
-      "summary": "Ahead of commencement of the bidding for its public issue tomorrow, consumer appliances maker Atomberg Technologies has raised ₹596.4 Cr…",
-      "url": "https://inc42.com/buzz/ipo-bound-atomberg-nets-%e2%82%b9596-cr-from-anchor-investors/",
-      "source": "Inc42",
-      "date": "2026-12-10",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a…",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-11",
       "category": "General",
-      "region": "India"
+      "region": "Global"
     },
     {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
       "source": "TechCrunch AI",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "LIC & GIC Lead IPO-Bound PRISM’s ₹1,507 Cr Anchor Round",
-      "summary": "Ahead of opening its public issue, hospitality giant PRISM, the parent company of OYO, has raised nearly ₹1,507 Cr by…",
-      "url": "https://inc42.com/buzz/ipo-bound-prism-nets-%e2%82%b91507-cr-from-anchor-investors/",
-      "source": "Inc42",
-      "date": "2026-12-10",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI…",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
       "source": "TechCrunch AI",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr",
-      "summary": "Meesho’s early backers Elevation Capital and Peak XV cumulatively sold 7 Cr shares of listed ecommerce major via block deals…",
-      "url": "https://inc42.com/buzz/meesho-bulk-deals-elevation-capital-peak-xv-partners-sell-shares-worth-%e2%82%b91866-cr/",
-      "source": "Inc42",
-      "date": "2026-12-10",
+      "title": "Jensen Huang had another bad day in Congress",
+      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-11",
       "category": "Tech",
-      "region": "India"
-    },
-    {
-      "title": "Perfora Narrows FY26 Loss By 33% YoY To ₹7 Cr, Revenue Jumps 25%",
-      "summary": "D2C oral care startup Perfora’s net loss narrowed 32.9% to ₹7 Cr in FY26 from ₹10.4 Cr in FY25. The…",
-      "url": "https://inc42.com/buzz/perfora-narrows-fy26-loss-by-33-yoy-to-%e2%82%b97-cr-revenue-jumps-25/",
-      "source": "Inc42",
-      "date": "2026-12-10",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Peak XV Partners Sells Groww Shares Worth ₹2,313 Cr",
-      "summary": "Peak XV Partners offloaded 10 Cr shares of listed fintech major Grow via multiple block deals today, as per market…",
-      "url": "https://inc42.com/buzz/peak-xv-partners-sells-groww-shares-worth-%e2%82%b92313-cr/",
-      "source": "Inc42",
-      "date": "2026-12-10",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-      "summary": "With $4.2 million in seed funding, Sunflower uses AI to personalize your inbox, reduce clutter, and help you respond to emails in your own voice.",
-      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-10",
-      "category": "General",
       "region": "Global"
     },
     {
-      "title": "Meet the man who designed Anthropic’s wild corporate structure",
-      "summary": "Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of…",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "title": "The minimalist phones are starting to figure it out",
+      "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light…",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
       "source": "The Verge AI",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Nvidia's austerity era appears to be hitting Nscale, which says its halting construction at a data center being built for Anthropic.",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-10",
+      "title": "[Update] InCred IPO Closes With 4.41X Oversubscription",
+      "summary": "Update | December 11, 2026, 20:10 IST Subscription for InCred Holdings’ IPO ended the third day of bidding with an…",
+      "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
+      "source": "Inc42",
+      "date": "2026-12-11",
       "category": "General",
-      "region": "Global"
+      "region": "India"
     },
     {
-      "title": "I wore Google’s trendy new AI glasses for a week",
-      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini. The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few…",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "source": "The Verge AI",
-      "date": "2026-12-10",
+      "title": "December’s New-Age Tech IPO Rush Tests Investor Appetite",
+      "summary": "“There is a tide in the affairs of men, which, taken at the flood, leads on to fortune,” says Brutus…",
+      "url": "https://inc42.com/features/decembers-new-age-tech-ipo-rush-tests-investor-appetite/",
+      "source": "Inc42",
+      "date": "2026-12-11",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "[Weekly funding roundup Dec 5-11] VC inflows surge on the back of $100M deals",
+      "summary": "Indian startups raised $403 million across 27 deals in the second week of December, nearly doubling the previous week's tally, led by two $100 million transactions by Navi and slice.",
+      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-5-11-vc-inflows-surge-100m-deals",
+      "source": "YourStory",
+      "date": "2026-12-11",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "ConfirmTkt founders to bootstrap new venture outside travel after ixigo exit",
+      "summary": "Dinesh Kumar Kotha and Sripad Vaidya have finalised their next business idea and plan to build for India with an eye on global markets.",
+      "url": "https://yourstory.com/2026/12/confirmtkt-founders-to-bootstrap-new-venture-outside-travel-after-ixigo-exit",
+      "source": "YourStory",
+      "date": "2026-12-11",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "[Update] Fibe IPO Subscribed 38% On Day 2, Receives Muted Retail Demand",
+      "summary": "Update| December 11, 2026, 19:20 IST Lendingtech company Fibe’s IPO was subscribed 38% at the end of the second day…",
+      "url": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/",
+      "source": "Inc42",
+      "date": "2026-12-11",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial…",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-11",
       "category": "General",
       "region": "Global"
     }

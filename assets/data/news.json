@@ -1,112 +1,112 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "source": "TechCrunch AI",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "title": "Gemini’s computer use is now free on Mac",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "date": "2026-12-15",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
       "source": "TechCrunch AI",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
-      "summary": "In a major consolidation in the Indian travel tech sector, online travel aggregator (OTA) ixigo will acquire a majority stake…",
-      "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include…",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "source": "The Verge AI",
+      "date": "2026-12-15",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "AI agents are running into a busywork problem",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-15",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+      "summary": "Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha…",
+      "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
       "source": "Inc42",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its…",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "source": "The Verge AI",
-      "date": "2026-12-14",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Apple is delaying Siri Recap and Live Rewind",
-      "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live…",
-      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-      "source": "The Verge AI",
-      "date": "2026-12-14",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "The AI clone economy",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a…",
-      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-14",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-      "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO…",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "source": "The Verge AI",
-      "date": "2026-12-14",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
-      "summary": "Chipmaking giant NVIDIA has signed an agreement to acquire up to a 14.04% stake in LTN Compute, a subsidiary of…",
-      "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
+      "title": "Yatra To Delist From Nasdaq After ixigo Acquisition",
+      "summary": "Online travel aggregator (OTA) Yatra Online Inc’s board has approved a plan to delist the company from the Nasdaq and…",
+      "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/",
       "source": "Inc42",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Gemini AI is getting a Muse-like agentic makeover",
-      "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the…",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "source": "The Verge AI",
-      "date": "2026-12-14",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "ElevenLabs sets up its first India office to support 1,000 Karnataka startups",
-      "summary": "ElevenLabs has inaugurated its first India office in Bengaluru and signed an MoU with the Karnataka government to support up to 1,000 startups with access to its Voice AI platform.",
-      "url": "https://yourstory.com/2026/12/elevenlabs-sets-up-its-first-india-office-to-support-1000-karnataka-startups",
-      "source": "YourStory",
-      "date": "2026-12-14",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "India's unicorn creation hits a four-year high in 2026",
-      "summary": "India minted 10 unicorns in 2026, its most since 2022, led by AI and fintech, with its first spacetech and defence tech unicorns.",
-      "url": "https://yourstory.com/2026/12/india-new-unicorns-2026-list",
-      "source": "YourStory",
-      "date": "2026-12-14",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr",
-      "summary": "Venture capital (VC) firm Nexus Venture Partners sold 53.44 Lakh shares of logistics major Delhivery for ₹253.9 Cr through a…",
-      "url": "https://inc42.com/buzz/nexus-venture-partners-sells-delhivery-shares-worth-%e2%82%b9254-cr/",
+      "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
+      "summary": "Walmart-owned Flipkart is weighing a shutdown of its value-commerce platform Shopsy amid a broader review of its businesses and spending…",
+      "url": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/",
       "source": "Inc42",
-      "date": "2026-12-14",
-      "category": "Tech",
+      "date": "2026-12-15",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "ixigo To Exit FreshBus With ₹14 Cr Stake Sale",
+      "summary": "Online travel aggregator (OTA) ixigo is set to exit intercity electric bus operator Freshbus completely. The company has entered an…",
+      "url": "https://inc42.com/buzz/ixigo-to-exit-freshbus-with-%e2%82%b914-cr-stake-sale/",
+      "source": "Inc42",
+      "date": "2026-12-15",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "PhonePe’s New Tune: How Lending Stole The Spotlight From UPI",
+      "summary": "A year ago towards the end of 2025 PhonePe’s problem seemed to be its over reliance on the core payments…",
+      "url": "https://inc42.com/features/phonepes-new-tune-how-lending-stole-the-spotlight-from-upi/",
+      "source": "Inc42",
+      "date": "2026-12-15",
+      "category": "General",
       "region": "India"
     }
   ]

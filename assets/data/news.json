@@ -1,113 +1,113 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-15",
+      "title": "Who are Sonny Baker and Siddharth Joon? Meet IPL's new crorepatis",
+      "summary": "Sonny Baker and Siddharth Joon emerged among the biggest buys at the IPL 2027 auction. Here's a look at their cricketing journeys, performances and record-breaking contracts.",
+      "url": "https://yourstory.com/2026/12/who-are-sonny-baker-and-siddharth-joon-meet-ipls-new-crorepatis",
+      "source": "YourStory",
+      "date": "2026-12-16",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "7 Trends that could change how India reads books in 2027",
+      "summary": "Explore seven book trends that could shape reading in 2027, from audiobooks and independent authors to special editions and online book clubs.",
+      "url": "https://yourstory.com/2026/12/7-trends-that-could-change-how-india-reads-books-in-2027",
+      "source": "YourStory",
+      "date": "2026-12-16",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "AWS Taps STMicroelectronics for Laser Chips to Power AI Data Centres",
+      "summary": "The second multi-year agreement will see the semiconductor maker supply indium phosphide lasers for AWS's cloud optical interconnect infrastructure.",
+      "url": "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-16",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it. The internet has never…",
+      "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "Gemini’s computer use is now free on Mac",
-      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "title": "Rapido Expands Its Food Delivery App Ownly To 8 New Cities",
+      "summary": "Ride-hailing unicorn Rapido has expanded its commission-free food delivery service, Ownly, to seven new cities beyond Bengaluru. Rapido’s Ownly is…",
+      "url": "https://inc42.com/buzz/rapido-expands-its-food-delivery-app-ownly-to-8-new-cities/",
+      "source": "Inc42",
+      "date": "2026-12-16",
+      "category": "Tech",
+      "region": "India"
+    },
+    {
+      "title": "Bots have taken over the internet. The data confirms it",
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review…",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-16",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "After the SaaSpocalypse: How Indian IT Learned to Sell What Was Meant to Kill It",
+      "summary": "Indian IT firms began the year with a stock rout over AI. By September, several were reporting how much the technology earns them.",
+      "url": "https://analyticsindiamag.com/it-services/after-the-saaspocalypse-how-indian-it-learned-to-sell-what-was-meant-to-kill-it",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-16",
+      "category": "Tech",
+      "region": "India"
+    },
+    {
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that…",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
       "source": "The Verge AI",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-15",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming…",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-16",
       "category": "General",
       "region": "Global"
     },
     {
-      "title": "The New York Times reaches AI licensing deal with Google",
-      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include…",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "source": "The Verge AI",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "category": "General",
       "region": "Global"
-    },
-    {
-      "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Will a cuter robot get physical AI into homes faster?",
-      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "AI agents are running into a busywork problem",
-      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
-      "summary": "Enterprise AI startup humanizetech.ai has raised ₹25 Cr ($2.7 Mn) in its first institutional funding round led by IAN Alpha…",
-      "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
-      "source": "Inc42",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Yatra To Delist From Nasdaq After ixigo Acquisition",
-      "summary": "Online travel aggregator (OTA) Yatra Online Inc’s board has approved a plan to delist the company from the Nasdaq and…",
-      "url": "https://inc42.com/buzz/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/",
-      "source": "Inc42",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
-      "summary": "Walmart-owned Flipkart is weighing a shutdown of its value-commerce platform Shopsy amid a broader review of its businesses and spending…",
-      "url": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/",
-      "source": "Inc42",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "ixigo To Exit FreshBus With ₹14 Cr Stake Sale",
-      "summary": "Online travel aggregator (OTA) ixigo is set to exit intercity electric bus operator Freshbus completely. The company has entered an…",
-      "url": "https://inc42.com/buzz/ixigo-to-exit-freshbus-with-%e2%82%b914-cr-stake-sale/",
-      "source": "Inc42",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "PhonePe’s New Tune: How Lending Stole The Spotlight From UPI",
-      "summary": "A year ago towards the end of 2025 PhonePe’s problem seemed to be its over reliance on the core payments…",
-      "url": "https://inc42.com/features/phonepes-new-tune-how-lending-stole-the-spotlight-from-upi/",
-      "source": "Inc42",
-      "date": "2026-12-15",
-      "category": "General",
-      "region": "India"
     }
   ]
 }

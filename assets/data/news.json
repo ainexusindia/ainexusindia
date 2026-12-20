@@ -1,50 +1,95 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
-      "title": "India’s draft guidelines for children on social media and gaming platforms: The lowdown",
-      "summary": "NCPCR has proposed default child-safety protections for social media and gaming platforms, with different restrictions for users below 13, aged 13–15 and aged 16–17. The post India’s draft guidelines for children on…",
-      "url": "https://www.medianama.com/2026/12/223-ncpcr-social-media-guidelines-children/",
-      "source": "MediaNama",
-      "date": "2026-12-19",
+      "title": "Ownership concerns major hurdle for faster EV adoption: Honda Cars India",
+      "summary": "Honda Cars India President and CEO Toshiyuki Yanagisawa believes addressing concerns around ownership experience will be important for the market to grow at a faster pace.",
+      "url": "https://yourstory.com/2026/12/ownership-concerns-major-hurdle-for-faster-ev-adoption-honda-cars-india",
+      "source": "YourStory",
+      "date": "2026-12-20",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Nazara Technologies Founder Nitish Mittersain Exits Board After 27 Years",
-      "summary": "Gaming major Nazara Technologies’ founder Nitish Mittersain has resigned from its board, stepping down as a non-executive director after 27…",
-      "url": "https://inc42.com/buzz/nazara-technologies-founder-nitish-mittersain-exits-board-after-27-years/",
+      "title": "Lenskart, Zoho, OYO founders join India's National Startup Advisory Council",
+      "summary": "From startup founders to an ISRO astronaut, Peyush Bansal, Ritesh Agarwal, Sridhar Vembu, and Shubhanshu Shukla join India’s National Startup Advisory Council.",
+      "url": "https://yourstory.com/2026/12/national-startup-advisory-council-members-2026",
+      "source": "YourStory",
+      "date": "2026-12-20",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Why Atomberg Needs More Than Fans After Dream Debut",
+      "summary": "Winning the first battle does not necessarily mean winning the war. For Atomberg Technologies, which made a stellar debut on…",
+      "url": "https://inc42.com/features/why-atomberg-needs-more-than-fans-after-dream-debut/",
       "source": "Inc42",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "21-day reset for 2027: Small habits that change your year",
-      "summary": "Try this 21-day reset with simple habits for better focus, healthier routines, improved discipline and a more intentional start to 2027.",
-      "url": "https://yourstory.com/2026/11/reset-habits-2027",
+      "title": "Delhivery opens new facility in Maharashtra to expand operations in central India",
+      "summary": "The latest facility at Umargaon, which replaces Delhivery's earlier gateway at Khapari and is the largest in Nagpur, is built to handle rising logistics demand across central India.",
+      "url": "https://yourstory.com/2026/12/delhivery-opens-new-facility-in-maharashtra-to-expand-operations-in-central-india",
       "source": "YourStory",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
+      "category": "Tech",
+      "region": "India"
+    },
+    {
+      "title": "Cybercriminals siphon off Rs 92 Cr from Bank of Maharashtra",
+      "summary": "Two major bank accounts have been defrauded. One belongs to the BCCI, from which Rs 3.5 crore was siphoned off, while the other is linked to the Maharashtra government's Chief Minister Gram Sadak Yojana, involving Rs 88…",
+      "url": "https://yourstory.com/2026/12/rs-92-cr-siphoned-off-from-bank-of-maharashtra-by-cybercriminals",
+      "source": "YourStory",
+      "date": "2026-12-20",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
-      "summary": "The funding will support Savitar’s expansion in the US and Middle East and strengthen its Indian product engineering and data teams.",
-      "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
-      "source": "YourStory",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch AI",
       "date": "2026-12-19",
       "category": "General",
-      "region": "India"
+      "region": "Global"
     },
     {
-      "title": "Battery Smart files draft papers for Rs 1,650-Cr IPO",
-      "summary": "Battery Smart's proposed IPO comprises a fresh issue of equity shares worth Rs 1,500 crore and an offer for sale of Rs 150 crore by existing shareholders, according to the Draft Red Herring Prospectus.",
-      "url": "https://yourstory.com/2026/12/battery-smart-files-draft-papers-for-rs-1650-cr-ipo",
-      "source": "YourStory",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch AI",
       "date": "2026-12-19",
       "category": "General",
-      "region": "India"
+      "region": "Global"
+    },
+    {
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge AI",
+      "date": "2026-12-19",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge AI",
+      "date": "2026-12-19",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge AI",
+      "date": "2026-12-19",
+      "category": "General",
+      "region": "Global"
     },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -60,51 +105,6 @@
       "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
       "source": "The Verge AI",
-      "date": "2026-12-18",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source": "The Verge AI",
-      "date": "2026-12-18",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-18",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-18",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-18",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "The Download: Changing Hollywood’s longevity narrative",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script.…",
-      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
-      "source": "MIT Technology Review",
       "date": "2026-12-18",
       "category": "General",
       "region": "Global"

@@ -1,14 +1,68 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
-      "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-      "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
-      "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+      "title": "2026: The Year Travel Tech Went Off The Beaten Track",
+      "summary": "If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to…",
+      "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
       "source": "Inc42",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "category": "General",
       "region": "India"
+    },
+    {
+      "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+      "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
+      "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+      "source": "Inc42",
+      "date": "2026-12-26",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+      "summary": "MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp’s alleged exclusion of Mappls from its location-sharing choices. His…",
+      "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+      "source": "Inc42",
+      "date": "2026-12-26",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+      "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
+      "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+      "source": "Inc42",
+      "date": "2026-12-26",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+      "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
+      "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+      "source": "Inc42",
+      "date": "2026-12-26",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-25",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge AI",
+      "date": "2026-12-25",
+      "category": "General",
+      "region": "Global"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
@@ -18,42 +72,6 @@
       "date": "2026-12-25",
       "category": "General",
       "region": "Global"
-    },
-    {
-      "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
-      "summary": "A string of outages at global technology firms and Indian lenders disrupted travel, payments and work for thousands of people across the country in 2026.",
-      "url": "https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again",
-      "source": "YourStory",
-      "date": "2026-12-25",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Straive files draft papers for Rs 3,000-cr IPO",
-      "summary": "The proposed IPO is entirely an Offer for Sale (OFS) by EQT, with no fresh issue component, according to the draft red herring prospectus (DRHP) filed with Sebi.",
-      "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
-      "source": "YourStory",
-      "date": "2026-12-25",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-      "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India…",
-      "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-      "source": "YourStory",
-      "date": "2026-12-25",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "PhonePe's financials: what the numbers show beyond UPI scale",
-      "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
-      "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
-      "source": "YourStory",
-      "date": "2026-12-25",
-      "category": "General",
-      "region": "India"
     },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -87,24 +105,6 @@
       "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
       "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "source": "TechCrunch AI",
-      "date": "2026-12-24",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge AI",
-      "date": "2026-12-24",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is…",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge AI",
       "date": "2026-12-24",
       "category": "General",
       "region": "Global"

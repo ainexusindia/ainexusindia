@@ -1,50 +1,68 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
-      "title": "2026: The Year Travel Tech Went Off The Beaten Track",
-      "summary": "If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to…",
-      "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
-      "source": "Inc42",
-      "date": "2026-12-26",
+      "title": "(Weekly funding roundup Dec 19-26) VC inflow Indian startup dip on lower number of deals",
+      "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
+      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
+      "source": "YourStory",
+      "date": "2026-12-27",
+      "category": "Tech",
+      "region": "India"
+    },
+    {
+      "title": "India records 8% economic growth in 2026: PM Modi",
+      "summary": "The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
+      "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
+      "source": "YourStory",
+      "date": "2026-12-27",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
-      "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
-      "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+      "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+      "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
+      "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
       "source": "Inc42",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
-      "summary": "MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp’s alleged exclusion of Mappls from its location-sharing choices. His…",
-      "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
-      "source": "Inc42",
-      "date": "2026-12-26",
+      "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+      "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+      "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+      "source": "YourStory",
+      "date": "2026-12-27",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
-      "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
-      "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
-      "source": "Inc42",
-      "date": "2026-12-26",
+      "title": "AI-driven cyberattacks cut across sectors in 2026",
+      "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
+      "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+      "source": "YourStory",
+      "date": "2026-12-27",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-      "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
-      "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
-      "source": "Inc42",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-26",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch AI",
       "date": "2026-12-26",
       "category": "General",
-      "region": "India"
+      "region": "Global"
     },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -87,24 +105,6 @@
       "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "source": "The Verge AI",
-      "date": "2026-12-24",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-24",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch AI",
       "date": "2026-12-24",
       "category": "General",
       "region": "Global"

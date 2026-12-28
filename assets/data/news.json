@@ -1,50 +1,104 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
-      "title": "(Weekly funding roundup Dec 19-26) VC inflow Indian startup dip on lower number of deals",
-      "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
-      "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
-      "source": "YourStory",
-      "date": "2026-12-27",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge AI",
+      "date": "2026-12-28",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise",
+      "summary": "Despite a 3% monthly decline in overall UPI transactions, average daily transaction volumes rose 0.3% and daily transaction value increased 2% in November. The post UPI transactions fell 3.0% to 24.72 billion in Nov…",
+      "url": "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup/",
+      "source": "MediaNama",
+      "date": "2026-12-28",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
+      "summary": "In 2026, mass layoffs swept across Big Tech and India's startup ecosystem as companies restructured, cut costs, and embraced AI.",
+      "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-28",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Lam Research Moves Ahead With $1 Bn Semiconductor Project in Karnataka",
+      "summary": "India has notified a new semiconductor manufacturing zone in Doddaballapura, Bengaluru Rural, for Lam Research's subsidiary, Silfex India.",
+      "url": "https://analyticsindiamag.com/ai-news/lam-research-moves-ahead-with-1-bn-semiconductor-project-in-karnataka",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-28",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
+      "summary": "The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop",
+      "url": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-28",
       "category": "Tech",
       "region": "India"
     },
     {
-      "title": "India records 8% economic growth in 2026: PM Modi",
-      "summary": "The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
-      "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
+      "title": "Apple flaw being actively exploited, says CERT-In",
+      "summary": "The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency's December 21 advisory, need a newer update.",
+      "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
       "source": "YourStory",
-      "date": "2026-12-27",
-      "category": "General",
+      "date": "2026-12-28",
+      "category": "Tech",
       "region": "India"
     },
     {
-      "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
-      "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
-      "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
-      "source": "Inc42",
-      "date": "2026-12-27",
+      "title": "This invisible light could make indoor air safer",
+      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside,…",
+      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-28",
       "category": "General",
-      "region": "India"
+      "region": "Global"
     },
     {
-      "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
-      "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
-      "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
-      "source": "YourStory",
-      "date": "2026-12-27",
+      "title": "What’s next in space for 2027",
+      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated…",
+      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-28",
       "category": "General",
-      "region": "India"
+      "region": "Global"
     },
     {
-      "title": "AI-driven cyberattacks cut across sectors in 2026",
-      "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
-      "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
-      "source": "YourStory",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-27",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch AI",
       "date": "2026-12-27",
       "category": "General",
-      "region": "India"
+      "region": "Global"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-27",
+      "category": "General",
+      "region": "Global"
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -53,60 +107,6 @@
       "source": "TechCrunch AI",
       "date": "2026-12-26",
       "category": "Tech",
-      "region": "Global"
-    },
-    {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-26",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-25",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge AI",
-      "date": "2026-12-25",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in…",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-25",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-24",
-      "category": "Tech",
-      "region": "Global"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" -…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge AI",
-      "date": "2026-12-24",
-      "category": "General",
       "region": "Global"
     }
   ]

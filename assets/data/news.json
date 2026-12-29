@@ -1,111 +1,111 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
-      "title": "The AI race to where?",
-      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "title": "Who Actually Ran AI in 2026? Meet the Year’s Biggest Power Players",
+      "summary": "From building frontier models and autonomous agents to expanding robotics and AI infrastructure, these leaders influenced the direction of artificial",
+      "url": "https://analyticsindiamag.com/global-tech/who-actually-ran-ai-in-2026-meet-the-years-biggest-power-players",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-29",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge AI",
+      "date": "2026-12-29",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Will SIM binding disrupt WhatsApp access? Raghav Chadha seeks clarity in Parliament",
+      "summary": "Chadha raised four practical concerns about the mandate, ranging from WhatsApp access on dual-SIM phones to disruptions for small businesses. The post Will SIM binding disrupt WhatsApp access? Raghav Chadha seeks…",
+      "url": "https://www.medianama.com/2026/12/223-raghav-chadha-sim-binding-whatsapp-users/",
+      "source": "MediaNama",
+      "date": "2026-12-29",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Startup news and updates: Daily roundup (December 29, 2026)",
+      "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here's the roundup for Tuesday, December 29, 2026.",
+      "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-29-2026",
+      "source": "YourStory",
+      "date": "2026-12-29",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Coforge Combines NEXA and Nuuron to Bring AI Agents to Insurance Rollouts",
+      "summary": "Coforge's new offering uses an insurance knowledge graph and enterprise AI suite to help insurers launch products across new markets faster.",
+      "url": "https://analyticsindiamag.com/ai-news/coforge-launches-agentic-ai-solution-to-speed-up-insurance-product-rollouts",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-29",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Bosch MPS Bets Mobility's Data Economy Will Run on Driver Consent",
+      "summary": "As DPDP rules take hold, Bosch MPS says its partner-led mobility ecosystem rests on consent, with drivers in charge of their data.",
+      "url": "https://analyticsindiamag.com/ai-highlights/bosch-mps-bets-mobilitys-data-economy-will-run-on-driver-consent",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-29",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "How will we know when we’ve found life beyond Earth?",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly…",
+      "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-29",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week…",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-29",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-28",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Can a word-guessing game keep AI under control?",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-28",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-28",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
       "source": "The Verge AI",
       "date": "2026-12-28",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "UPI transactions fell 3.0% to 24.72 billion in Nov 2026, but daily average continued to rise",
-      "summary": "Despite a 3% monthly decline in overall UPI transactions, average daily transaction volumes rose 0.3% and daily transaction value increased 2% in November. The post UPI transactions fell 3.0% to 24.72 billion in Nov…",
-      "url": "https://www.medianama.com/2026/12/223-upi-transactions-november-2026-roundup/",
-      "source": "MediaNama",
-      "date": "2026-12-28",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "2026 in Pink Slips: Big Tech, Indian Startups, and the AI Restructuring Wave",
-      "summary": "In 2026, mass layoffs swept across Big Tech and India's startup ecosystem as companies restructured, cut costs, and embraced AI.",
-      "url": "https://analyticsindiamag.com/ai-features/the-great-workforce-reset-of-2026",
-      "source": "Analytics India Magazine",
-      "date": "2026-12-28",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Lam Research Moves Ahead With $1 Bn Semiconductor Project in Karnataka",
-      "summary": "India has notified a new semiconductor manufacturing zone in Doddaballapura, Bengaluru Rural, for Lam Research's subsidiary, Silfex India.",
-      "url": "https://analyticsindiamag.com/ai-news/lam-research-moves-ahead-with-1-bn-semiconductor-project-in-karnataka",
-      "source": "Analytics India Magazine",
-      "date": "2026-12-28",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Anthropic Engineer Admits Company Put Claude's PC Detective to Work",
-      "summary": "The discovery followed an investigation by developers associated with LiteLoaderCC, an open-source project that reverse-engineers and modifies Claude's desktop",
-      "url": "https://analyticsindiamag.com/ai-news/anthropic-engineer-admits-company-put-claudes-pc-detective-to-work",
-      "source": "Analytics India Magazine",
-      "date": "2026-12-28",
-      "category": "Tech",
-      "region": "India"
-    },
-    {
-      "title": "Apple flaw being actively exploited, says CERT-In",
-      "summary": "The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency's December 21 advisory, need a newer update.",
-      "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
-      "source": "YourStory",
-      "date": "2026-12-28",
-      "category": "Tech",
-      "region": "India"
-    },
-    {
-      "title": "This invisible light could make indoor air safer",
-      "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside,…",
-      "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-28",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "What’s next in space for 2027",
-      "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated…",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-28",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-27",
-      "category": "Tech",
-      "region": "Global"
-    },
-    {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-27",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-27",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-26",
       "category": "Tech",
       "region": "Global"
     }

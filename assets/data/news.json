@@ -1,50 +1,104 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
-      "title": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
-      "summary": "Banks increasingly come under cyber attacks The cyber incident was identified on December 19 and Jio Payments has undertaken all corrective measures Jio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio…",
-      "url": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company",
+      "title": "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow",
+      "summary": "Infosys is using AI agents and security tools to protect clients as its cybersecurity business approaches billion-dollar scale.",
+      "url": "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-31",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Flipkart retains Sriram Venkataraman as group CFO",
+      "summary": "Walmart-owned Flipkart has reversed its earlier decision to part ways with Sriram Venkataraman, with the executive set to continue as the group's chief financial officer (CFO), according to a Moneycontrol report. The…",
+      "url": "https://yourstory.com/2026/12/flipkart-retains-sriram-venkataraman-group-cfo",
       "source": "YourStory",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "category": "Tech",
       "region": "India"
     },
     {
-      "title": "Honasa buys 26% stake more in Couch Commerce for Rs 85 cr",
-      "summary": "Honasa had acquired 25% stake in Dec 2025 Honasa aims to expand its addressable market across beauty and personal care through differentiated, new-age brands in large, premiumising categories Honasa Consumer Ltd, which…",
-      "url": "https://yourstory.com/2026/12/honasa-buys-26-stake-more-in-couch-commerce-for-rs-85-cr",
-      "source": "YourStory",
-      "date": "2026-12-30",
+      "title": "India’s Banks are Losing to Hackers in the Race Against Time",
+      "summary": "As banks adopt agentic AI frameworks, the risks are becoming more complex, particularly when AI systems are authorised to initiate financial transactions.",
+      "url": "https://analyticsindiamag.com/enterprise-ai/indias-banks-are-losing-to-hackers-in-the-race-against-time",
+      "source": "Analytics India Magazine",
+      "date": "2026-12-31",
+      "category": "Tech",
+      "region": "India"
+    },
+    {
+      "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
+      "summary": "India’s ecommerce startups raised $1.53 Bn across 238 deals in 2026 through December 20, according to Inc42’s Annual Indian Tech…",
+      "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
+      "source": "Inc42",
+      "date": "2026-12-31",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Nexus Ventures, Qualcomm-backed MoveInSync files IPO papers",
-      "summary": "MoveInSync is in the corporate mobility space The IPO of MoveInSync will be a combination of fresh issues of shares and offer for sale AI-driven workplace commute solutions provider MoveInSync Technology Solutions Ltd,…",
-      "url": "https://yourstory.com/2026/12/nexus-ventures-qualcomm-backed-moveinsync-files-ipo-papers",
-      "source": "YourStory",
-      "date": "2026-12-30",
+      "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
+      "summary": "Bengaluru-based market analytics startup Tradomate has raised $2.5 Mn (about ₹23.4 Cr) in a funding round led by Roots Ventures,…",
+      "url": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
+      "source": "Inc42",
+      "date": "2026-12-31",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Dixon Technologies scraps JV with Chinese firm, to go solo in display manufacturing",
-      "summary": "Dixon Technologies is an EMS company Dixon Technologies intends to go solo with display module manufacturing and is looking at partnering with other brands The share price of Dixon Technologies fell sharply in Wednesday…",
-      "url": "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm",
-      "source": "YourStory",
-      "date": "2026-12-30",
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s…",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source": "MIT Technology Review",
+      "date": "2026-12-31",
       "category": "General",
-      "region": "India"
+      "region": "Global"
     },
     {
-      "title": "Pocket FM parent posts 65% revenue growth in FY26, net loss narrows 70%",
-      "summary": "AI driving content creation for Pocket Entertainment Pocket Entertainment turned adjusted EBITDA positive in FY26 and expects its revenues to exceed Rs 4,500 crore in FY27 Pocket Entertainment, the AI entertainment…",
-      "url": "https://yourstory.com/2026/12/pocket-entertainment-sees-65-rise-in-revenues-for-fy26-losses-down-70",
-      "source": "YourStory",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch AI",
       "date": "2026-12-30",
       "category": "General",
-      "region": "India"
+      "region": "Global"
+    },
+    {
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge AI",
+      "date": "2026-12-30",
+      "category": "Tech",
+      "region": "Global"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge AI",
+      "date": "2026-12-30",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge AI",
+      "date": "2026-12-30",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge AI",
+      "date": "2026-12-30",
+      "category": "General",
+      "region": "Global"
     },
     {
       "title": "Job titles of the future: Neural implant trainer",
@@ -52,60 +106,6 @@
       "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
       "source": "MIT Technology Review",
       "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Here are the climate highs and lows of 2026",
-      "summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and…",
-      "url": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-      "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief…",
-      "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-29",
-      "category": "Tech",
-      "region": "Global"
-    },
-    {
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point,…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "source": "The Verge AI",
-      "date": "2026-12-29",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-29",
       "category": "General",
       "region": "Global"
     }

@@ -1,50 +1,86 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
-      "title": "Infosys' Cybersecurity Business Could Reach $1.5 Bn as AI Risks Grow",
-      "summary": "Infosys is using AI agents and security tools to protect clients as its cybersecurity business approaches billion-dollar scale.",
-      "url": "https://analyticsindiamag.com/ai-news/infosys-cybersecurity-business-could-reach-15-billion-as-ai-risks-grow",
-      "source": "Analytics India Magazine",
-      "date": "2026-12-31",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Flipkart retains Sriram Venkataraman as group CFO",
-      "summary": "Walmart-owned Flipkart has reversed its earlier decision to part ways with Sriram Venkataraman, with the executive set to continue as the group's chief financial officer (CFO), according to a Moneycontrol report. The…",
-      "url": "https://yourstory.com/2026/12/flipkart-retains-sriram-venkataraman-group-cfo",
+      "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+      "summary": "Consumers across the country ordered food, groceries and other essentials to celebrate the arrival of 2027.",
+      "url": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027",
       "source": "YourStory",
-      "date": "2026-12-31",
-      "category": "Tech",
-      "region": "India"
-    },
-    {
-      "title": "India’s Banks are Losing to Hackers in the Race Against Time",
-      "summary": "As banks adopt agentic AI frameworks, the risks are becoming more complex, particularly when AI systems are authorised to initiate financial transactions.",
-      "url": "https://analyticsindiamag.com/enterprise-ai/indias-banks-are-losing-to-hackers-in-the-race-against-time",
-      "source": "Analytics India Magazine",
-      "date": "2026-12-31",
-      "category": "Tech",
-      "region": "India"
-    },
-    {
-      "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
-      "summary": "India’s ecommerce startups raised $1.53 Bn across 238 deals in 2026 through December 20, according to Inc42’s Annual Indian Tech…",
-      "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
-      "source": "Inc42",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "category": "General",
       "region": "India"
     },
     {
-      "title": "Tradomate Raises $2.5 Mn To Build Broking Business",
-      "summary": "Bengaluru-based market analytics startup Tradomate has raised $2.5 Mn (about ₹23.4 Cr) in a funding round led by Roots Ventures,…",
-      "url": "https://inc42.com/buzz/tradomate-raises-2-5-mn-to-build-broking-business/",
-      "source": "Inc42",
-      "date": "2026-12-31",
+      "title": "Until breathing feels good",
+      "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because…",
+      "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+      "source": "MIT Technology Review",
+      "date": "2027-01-01",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+      "summary": "The company allotted 145 million compulsorily convertible preference shares of face value Rs 10 each at Rs 30.63 apiece on December 31, 2026.",
+      "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+      "source": "YourStory",
+      "date": "2027-01-01",
+      "category": "Tech",
+      "region": "India"
+    },
+    {
+      "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+      "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+      "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+      "source": "YourStory",
+      "date": "2027-01-01",
       "category": "General",
       "region": "India"
+    },
+    {
+      "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+      "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it…",
+      "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+      "source": "YourStory",
+      "date": "2027-01-01",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec",
+      "summary": "Gross GST collection grew on buoyant domestic transactions and imports.",
+      "url": "https://yourstory.com/2027/01/gross-gst-collections-up-24-to-over-rs-216-lakh-cr-in-dec",
+      "source": "YourStory",
+      "date": "2027-01-01",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-31",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch AI",
+      "date": "2026-12-31",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three…",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge AI",
+      "date": "2026-12-31",
+      "category": "General",
+      "region": "Global"
     },
     {
       "title": "How Copenhagen charts a path forward for clean shipping",
@@ -71,42 +107,6 @@
       "source": "The Verge AI",
       "date": "2026-12-30",
       "category": "Tech",
-      "region": "Global"
-    },
-    {
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge AI",
-      "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "source": "The Verge AI",
-      "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be…",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge AI",
-      "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Job titles of the future: Neural implant trainer",
-      "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days…",
-      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-30",
-      "category": "General",
       "region": "Global"
     }
   ]

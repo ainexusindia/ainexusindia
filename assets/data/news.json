@@ -1,14 +1,86 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
-      "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
-      "summary": "Consumers across the country ordered food, groceries and other essentials to celebrate the arrival of 2027.",
-      "url": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027",
-      "source": "YourStory",
-      "date": "2027-01-01",
+      "title": "Bengaluru Residents Want Potholes Fixed. Their AI Agents are Calling BBMP",
+      "summary": "From garbage collection to potholes and broken streetlights, some Bengaluru residents are turning to AI assistants to file complaints and contact officials.",
+      "url": "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+      "source": "Analytics India Magazine",
+      "date": "2027-01-02",
       "category": "General",
       "region": "India"
+    },
+    {
+      "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+      "summary": "Amid rising cyber threats, the Reserve Bank on Friday announced that it is hiring chiefs for artificial intelligence and information security. The central bank is also hiring a chief technology officer (CTO) and a chief…",
+      "url": "https://yourstory.com/2027/01/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security",
+      "source": "YourStory",
+      "date": "2027-01-02",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+      "summary": "Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.…",
+      "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+      "source": "Inc42",
+      "date": "2027-01-02",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
+      "summary": "With the onset of the New Year and festive celebrations, the funding flow remained subdued in the Indian startup ecosystem.…",
+      "url": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
+      "source": "Inc42",
+      "date": "2027-01-02",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "MediaNama This Week: Top 10 Stories (26 December – 1 January 2027)",
+      "summary": "The ten most-read MediaNama stories this week. The full curated edition lands in newsletter inboxes on Monday morning. RBI cancels… The post MediaNama This Week: Top 10 Stories (26 December – 1 January 2027) appeared…",
+      "url": "https://www.medianama.com/2027/01/223-medianama-this-week-top-10-stories-26-december-1-january-2027/",
+      "source": "MediaNama",
+      "date": "2027-01-02",
+      "category": "General",
+      "region": "India"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one…",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge AI",
+      "date": "2027-01-01",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch AI",
+      "date": "2027-01-01",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "date": "2027-01-01",
+      "category": "General",
+      "region": "Global"
+    },
+    {
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic…",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge AI",
+      "date": "2027-01-01",
+      "category": "General",
+      "region": "Global"
     },
     {
       "title": "Until breathing feels good",
@@ -18,42 +90,6 @@
       "date": "2027-01-01",
       "category": "General",
       "region": "Global"
-    },
-    {
-      "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
-      "summary": "The company allotted 145 million compulsorily convertible preference shares of face value Rs 10 each at Rs 30.63 apiece on December 31, 2026.",
-      "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
-      "source": "YourStory",
-      "date": "2027-01-01",
-      "category": "Tech",
-      "region": "India"
-    },
-    {
-      "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
-      "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
-      "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-      "source": "YourStory",
-      "date": "2027-01-01",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
-      "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it…",
-      "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
-      "source": "YourStory",
-      "date": "2027-01-01",
-      "category": "General",
-      "region": "India"
-    },
-    {
-      "title": "Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec",
-      "summary": "Gross GST collection grew on buoyant domestic transactions and imports.",
-      "url": "https://yourstory.com/2027/01/gross-gst-collections-up-24-to-over-rs-216-lakh-cr-in-dec",
-      "source": "YourStory",
-      "date": "2027-01-01",
-      "category": "General",
-      "region": "India"
     },
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -71,42 +107,6 @@
       "source": "TechCrunch AI",
       "date": "2026-12-31",
       "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "2026’s biggest power play",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three…",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge AI",
-      "date": "2026-12-31",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "How Copenhagen charts a path forward for clean shipping",
-      "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s…",
-      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-      "source": "MIT Technology Review",
-      "date": "2026-12-31",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch AI",
-      "date": "2026-12-30",
-      "category": "General",
-      "region": "Global"
-    },
-    {
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports…",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge AI",
-      "date": "2026-12-30",
-      "category": "Tech",
       "region": "Global"
     }
   ]
